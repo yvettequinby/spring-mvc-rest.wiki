@@ -39,4 +39,9 @@ POST http://localhost:8080/api/v1/customers
 PUT http://localhost:8080/api/v1/customers/1
 `{"id":"1", "firstName":"Yoko","lastName":"Ono"}`
 
+PATCH http://localhost:8080/api/v1/customers/1
+`{"id":"1", "firstName":"Toko"}`
+
+DELETE http://localhost:8080/api/v1/customers/1
+
 

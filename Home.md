@@ -6,8 +6,10 @@ This project is a demo application for REST API services using Spring Boot and S
 * Spring 5
 * Spring MVC
 * Spring Data (JPA)
+* Hibernate
 * H2 Database
 * Mapstruct
+* Jackson / JSON
 * Tomcat (embedded spring boot server)
 * Lombok
 * JUnit

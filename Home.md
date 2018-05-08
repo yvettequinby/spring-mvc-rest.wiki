@@ -34,12 +34,12 @@ GET http://localhost:8080/api/v1/customers
 GET http://localhost:8080/api/v1/customers/1
 
 POST http://localhost:8080/api/v1/customers
-`{"id":"1", "firstName":"John","lastName":"Lennon"}`
+`{"firstName":"John","lastName":"Lennon"}`
 
-PUT http://localhost:8080/api/v1/customers/1
+PUT http://localhost:8080/api/v1/customers
 `{"id":"1", "firstName":"Yoko","lastName":"Ono"}`
 
-PATCH http://localhost:8080/api/v1/customers/1
+PATCH http://localhost:8080/api/v1/customers
 `{"id":"1", "firstName":"Toko"}`
 
 DELETE http://localhost:8080/api/v1/customers/1

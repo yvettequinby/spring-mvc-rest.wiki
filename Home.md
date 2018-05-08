@@ -14,6 +14,7 @@ This project is a demo application for REST API services using Spring Boot and S
 * Lombok
 * JUnit
 * Mockito
+* Swagger
 
 # Requirements
 * Maven
@@ -27,6 +28,9 @@ If using an IDE, it is helpful to install plugins that support [Project Lombok](
 Mapstruct compiles generated classes at runtime. This can sometimes cause issues in an IDE. If having trouble running test classes in the IDE, do a compile first.
 
 # How To Access REST API
+
+Full Swagger documentation of the API can be accessed via a browser at http://localhost:8080/swagger-ui.html or (code readable) at http://localhost:8080/v2/api-docs.
+
 [Postman](https://www.getpostman.com/) is a handy tool for testing REST APIs. Some examples of API calls are below.
 
 GET http://localhost:8080/api/v1/customers

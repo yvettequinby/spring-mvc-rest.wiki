@@ -33,19 +33,5 @@ Full Swagger documentation of the API can be accessed via a browser at http://lo
 
 [Postman](https://www.getpostman.com/) is a handy tool for testing REST APIs. Some examples of API calls are below.
 
-GET http://localhost:8080/api/v1/customers
-
-GET http://localhost:8080/api/v1/customers/1
-
-POST http://localhost:8080/api/v1/customers
-`{"firstName":"John","lastName":"Lennon"}`
-
-PUT http://localhost:8080/api/v1/customers
-`{"id":"1", "firstName":"Yoko","lastName":"Ono"}`
-
-PATCH http://localhost:8080/api/v1/customers
-`{"id":"1", "firstName":"Toko"}`
-
-DELETE http://localhost:8080/api/v1/customers/1
 
 
